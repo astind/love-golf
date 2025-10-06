@@ -1,16 +1,16 @@
 
 local Game = require "src.game"
 
-local golfGame = Game()
+local game = Game()
 
 function love.load()
 
 end
 
 function love.update()
-	golfGame:update()
+	game:update()
 end
 
 function love.draw()
-	golfGame:draw()
+	game:draw()
 end

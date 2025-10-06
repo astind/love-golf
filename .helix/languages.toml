@@ -1,3 +1,0 @@
-[language-server.lua-language-server]
-command = "lua-language-server"
-args = ["--conifgpath", ".luarc.json"]

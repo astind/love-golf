@@ -1,11 +1,15 @@
 {
-  "Lua.workspace.userThirdParty": ["/home/dillon/helix/lang-server/lua/addons"],
-    "workspace.library": [
-        "${addons}/love2d/module/library"
-    ],
-    "runtime.version": "LuaJIT",
-    "runtime.special": {
-        "love.filesystem.load": "loadfile"
-    },
-    "workspace.checkThirdParty": false
+  "workspace.userThirdParty": [
+    "/home/dillon/helix/lang-server/lua/addons"
+  ],
+  "workspace.library": [
+    "${addons}/love2d/module/library",
+        "${3rd}/love2d/library",
+        "/home/dillon/helix/lang-server/lua/addons/love2d/library"
+  ],
+  "runtime.version": "LuaJIT",
+  "runtime.special": {
+    "love.filesystem.load": "loadfile"
+  },
+  "workspace.checkThirdParty": "Apply"
 }

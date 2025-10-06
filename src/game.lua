@@ -6,7 +6,7 @@ Game = Class{
 }
 
 function Game:update(dt)
-
+  
 end
 
 function Game:draw()
